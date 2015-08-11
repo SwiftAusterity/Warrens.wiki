@@ -1,4 +1,6 @@
-NetMUD is a c#.net MUD engine. At various points it will have "release" branches marked.
+NetMUD is a c#.net MUD engine. At various points it will have "release" branches marked. It will have a web-based registration and character management system. Web based game-object editing tools. Web-accessible logs and game-system controls. Automated web-accessible help system to showcase features of the game to prospective players.
+
+HTML5 websockets based in-site game client with additional configurable tcp/ip access port listeners.
 
 The first stage will be a fully functional stripped down system. Zones, rooms, objects, npcs, players. 1 skill, 1 spell, 1 race, 1 class, 1 npc, 1 of each object, 1 room.
 
