@@ -12,4 +12,4 @@ The second stage will be the fully featured system. Physics-based interaction, f
 
 The final branch will be private as it will contain my personal IP and the live version of the game I'll be running off of this engine.
 
-Feel free to fork it at any time.
+Feel free to fork it at any time. Contact me if you want to contribute more directly.
